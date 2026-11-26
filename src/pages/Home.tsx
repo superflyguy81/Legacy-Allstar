@@ -15,7 +15,7 @@ import {
 function Home() {
   return (
     <>
-      <section className="hero">
+      <section className="hero hero-video">
         <div className="hero-image">
           <video
             src={homeHero}

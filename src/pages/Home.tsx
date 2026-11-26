@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import Icon from '../components/Icon'
-import homeHero from '../assets/stock/home-hero.jpg'
+import homeHero from '../assets/stock/home-hero.mp4'
 import welcome from '../assets/stock/welcome.jpg'
 import {
   CONTACT_EMAIL,
@@ -17,7 +17,14 @@ function Home() {
     <>
       <section className="hero">
         <div className="hero-image">
-          <img src={homeHero} alt="Legacy All-Stars students smiling together on campus" />
+          <video
+            src={homeHero}
+            controls
+            autoPlay
+            muted
+            playsInline
+            preload="metadata"
+          />
         </div>
         <div className="hero-content">
           <span className="eyebrow">Legacy All-Stars</span>

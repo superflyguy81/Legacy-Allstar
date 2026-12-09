@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom'
 import Icon from '../components/Icon'
-import homeHero from '../assets/stock/home-hero.mp4'
 import welcome from '../assets/stock/welcome.jpg'
 import {
   CONTACT_EMAIL,
@@ -16,9 +15,9 @@ function Home() {
   return (
     <>
       <section className="hero hero-video">
-        <div className="hero-image">
+        <div className="hero-video">
           <video
-            src={homeHero}
+            src="https://legacy-allstars-media.colemanarionne2.workers.dev/Properties/videos/VID_20261125_172048.mp4"
             controls
             autoPlay
             muted

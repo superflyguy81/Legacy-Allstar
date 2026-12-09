@@ -587,12 +587,12 @@ p {
   min-height: 560px;
 }
 
-.hero-image {
+.hero-video {
   overflow: hidden;
 }
 
-.hero-image img,
-.hero-image video {
+.hero-video img,
+.hero-video video {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -629,7 +629,7 @@ p {
     min-height: auto;
   }
 
-  .hero-image {
+  .hero-video {
     height: 320px;
   }
 
@@ -710,7 +710,7 @@ p {
   font-size: 1.05rem;
 }
 
-.page-hero-image img {
+.page-hero-video img {
   border-radius: 8px;
   box-shadow: var(--shadow);
   width: 100%;
@@ -724,7 +724,7 @@ p {
     grid-template-columns: 1fr;
   }
 
-  .page-hero-image img {
+  .page-hero-video img {
     height: 260px;
   }
 }
@@ -1014,12 +1014,12 @@ p {
   padding: 0 8px;
 }
 
-.experience-hero-image {
+.experience-hero-video {
   min-height: 590px;
   position: relative;
 }
 
-.experience-hero-image::after {
+.experience-hero-video::after {
   content: '';
   position: absolute;
   inset: 0;
@@ -1027,7 +1027,7 @@ p {
     linear-gradient(0deg, rgba(14, 23, 48, 0.5), transparent 34%);
 }
 
-.experience-hero-image img {
+.experience-hero-video img {
   width: 100%;
   height: 100%;
   position: absolute;
@@ -1035,7 +1035,7 @@ p {
   object-fit: cover;
 }
 
-.hero-image-caption {
+.hero-video-caption {
   position: absolute;
   z-index: 1;
   bottom: 28px;
@@ -1502,7 +1502,7 @@ p {
     padding: 56px 24px;
   }
 
-  .experience-hero-image {
+  .experience-hero-video {
     min-height: 380px;
   }
 
@@ -1532,7 +1532,7 @@ p {
     padding: 44px 20px;
   }
 
-  .experience-hero-image {
+  .experience-hero-video {
     min-height: 310px;
   }
 
@@ -2290,15 +2290,15 @@ p {
   padding: 0 0 20px;
 }
 /* Home hero media — framed at 40% from top */
-.hero-image img,
-.hero-image video {
+.hero-video img,
+.hero-video video {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center 40%;
 }
 
-.hero-image video {
+.hero-video video {
   background-color: #000;
   object-fit: contain;
 }
@@ -2314,7 +2314,7 @@ p {
 }
 
 /* Interior page hero photos */
-.page-hero-image img {
+.page-hero-video img {
   border-radius: 8px;
   box-shadow: var(--shadow);
   width: 100%;
@@ -2337,8 +2337,8 @@ p {
 /* Mobile overrides so crops still look right on phones */
 @media (max-width: 860px) {
   .split-image img { height: 320px; }
-  .page-hero-image img { height: 260px; }
+  .page-hero-video img { height: 260px; }
 }
 @media (max-width: 860px) {
-  .page-hero-image img { height: 340px; object-position: center 25%; }
+  .page-hero-video img { height: 340px; object-position: center 25%; }
 }

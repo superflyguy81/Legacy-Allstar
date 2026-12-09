@@ -33,7 +33,7 @@ function Home() {
             development, life skills, and meaningful community connections.
           </p>
           <div className="hero-actions">
-            <Link to="/families/enroll" className="btn btn-primary">Enroll a Student</Link>
+            <Link to="/families/enroll" className="btn btn-primary">Register a Student</Link>
             <Link to="/get-involved/mentor" className="btn btn-outline-light">Become a Mentor</Link>
           </div>
           <Link to="/about" className="link-arrow link-arrow-light">Learn More About Legacy &rarr;</Link>
@@ -93,7 +93,7 @@ function Home() {
               life-skills development, career exposure, and a community committed to helping
               them grow.
             </p>
-            <Link to="/families/enroll" className="btn btn-primary">Enroll a Student</Link>
+            <Link to="/families/enroll" className="btn btn-primary">Register a Student</Link>
           </div>
           <div className="pathway pathway-mentors">
             <span className="eyebrow">For Mentors</span>
@@ -240,7 +240,7 @@ function Home() {
           believing in them.
         </p>
         <div className="hero-actions">
-          <Link to="/families/enroll" className="btn btn-primary">Enroll a Student</Link>
+          <Link to="/families/enroll" className="btn btn-primary">Register a Student</Link>
           <Link to="/get-involved/mentor" className="btn btn-outline-light">Become a Mentor</Link>
         </div>
         <p className="cta-motto">Building Leaders. Creating Legacy.</p>

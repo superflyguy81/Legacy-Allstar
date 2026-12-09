@@ -23,7 +23,7 @@ function Footer() {
           </nav>
           <nav className="footer-nav">
             <span className="footer-heading">For Families</span>
-            <Link to="/families/enroll">Enroll a Student</Link>
+            <Link to="/families/enroll">Register a Student</Link>
             <Link to="/families/parent-information">Parent Information</Link>
             <Link to="/families/faqs">FAQs</Link>
             <Link to="/families/youth-safety">Youth Safety</Link>

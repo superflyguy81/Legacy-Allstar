@@ -24,7 +24,7 @@ export const REGISTRATION_FEE_NOTE =
 export const mailto = (subject: string) =>
   `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}`
 
-export const ENROLL_MAILTO = mailto('Enroll a Student - Legacy All-Stars')
+export const ENROLL_MAILTO = mailto('Register a Student - Legacy All-Stars')
 export const MENTOR_MAILTO = mailto('Become a Mentor - Legacy All-Stars')
 export const VOLUNTEER_MAILTO = mailto('Volunteer - Legacy All-Stars')
 export const PARTNER_MAILTO = mailto('Community Partnership - Legacy All-Stars')

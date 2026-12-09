@@ -17,7 +17,7 @@ const NAV_ITEMS: NavItem[] = [
     to: '/families',
     label: 'For Families',
     children: [
-      { to: '/families/enroll', label: 'Enroll a Student' },
+      { to: '/families/enroll', label: 'Register a Student' },
       { to: '/families/parent-information', label: 'Parent Information' },
       { to: '/families/faqs', label: 'FAQs' },
       { to: '/families/youth-safety', label: 'Youth Safety' },

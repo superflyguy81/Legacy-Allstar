@@ -1,7 +1,7 @@
 import PageHero from '../components/PageHero'
 import Icon from '../components/Icon'
 import contactHero from '../assets/stock/contact-hero.jpg'
-import { CONTACT_EMAIL, FACEBOOK_URL, INSTAGRAM_URL } from '../data/content'
+import {CONTACT_EMAIL, FACEBOOK_URL, INSTAGRAM_URL, YOUTUBE_URL} from '../data/content'
 
 function Contact() {
   return (
@@ -43,6 +43,15 @@ function Contact() {
                 className="social-link"
               >
                 <Icon name="instagram" className="social-icon" />
+              </a>
+              <a
+                  href={YOUTUBE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Legacy All-Stars on YouTube"
+                  className="social-link"
+              >
+                <Icon name="youtube" className="social-icon" />
               </a>
             </div>
           </div>

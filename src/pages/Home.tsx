@@ -16,13 +16,12 @@ function Home() {
     <>
       <section className="hero hero-video">
         <div className="hero-video">
-          <video
-            src="https://legacy-allstars-media.colemanarionne2.workers.dev/Properties/videos/VID_20261125_172048.mp4"
-            controls
-            autoPlay
-            muted
-            playsInline
-            preload="metadata"
+          <iframe
+            src="https://www.youtube.com/embed/hc94oUtpU2k?autoplay=1&mute=1&playsinline=1&rel=0"
+            title="Legacy All-Stars video"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
           />
         </div>
         <div className="hero-content">

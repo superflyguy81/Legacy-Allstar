@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import Icon from './Icon'
-import { CONTACT_EMAIL, FACEBOOK_URL, INSTAGRAM_URL } from '../data/content'
+import { CONTACT_EMAIL, FACEBOOK_URL, INSTAGRAM_URL, YOUTUBE_URL } from '../data/content'
 
 function Footer() {
   const year = new Date().getFullYear()
@@ -56,6 +56,15 @@ function Footer() {
               className="social-link"
             >
               <Icon name="instagram" className="social-icon" />
+            </a>
+            <a
+              href={YOUTUBE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Legacy All-Stars on YouTube"
+              className="social-link"
+            >
+              <Icon name="youtube" className="social-icon" />
             </a>
           </div>
         </div>

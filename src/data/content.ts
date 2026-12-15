@@ -12,6 +12,7 @@ export const SOCIAL_HANDLE = '@legacyallstarsorg'
 
 export const FACEBOOK_URL = 'https://www.facebook.com/share/1DBEgu4iMM/?mibextid=wwXIfr'
 export const INSTAGRAM_URL = 'https://www.instagram.com/legacyallstarsorg'
+export const YOUTUBE_URL = 'https://www.youtube.com/@legacyallstarsorg'
 
 export const ENROLL_FORM_URL = 'https://forms.gle/GeYdAtzhohCU6exp7'
 export const MENTOR_FORM_URL = 'https://forms.gle/AX36VAdwfsz6DcP16'

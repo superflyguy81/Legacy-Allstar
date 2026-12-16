@@ -8,11 +8,11 @@ import antoine from '../assets/board/antoine.png'
 import george from '../assets/board/george.jpg'
 
 export const CONTACT_EMAIL = 'legacyallstarsorg@gmail.com'
-export const SOCIAL_HANDLE = '@legacyallstarsorg'
 
 export const FACEBOOK_URL = 'https://www.facebook.com/share/1DBEgu4iMM/?mibextid=wwXIfr'
 export const INSTAGRAM_URL = 'https://www.instagram.com/legacyallstarsorg'
 export const YOUTUBE_URL = 'https://www.youtube.com/@legacyallstarsorg'
+export const TIKTOK_URL = 'https://www.tiktok.com/@legacyallstars.org'
 
 export const ENROLL_FORM_URL = 'https://forms.gle/GeYdAtzhohCU6exp7'
 export const MENTOR_FORM_URL = 'https://forms.gle/AX36VAdwfsz6DcP16'
